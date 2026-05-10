@@ -1,0 +1,6 @@
+wget
+unzip
+curl
+gnupg
+chromium
+chromium-driver
